@@ -12,7 +12,6 @@ const nav = [
     {label: 'Игровые компьютеры'},
     {label: 'MONOLITH'},
     {label: 'HYPERPC HERO'}
-
 ]
 
 const buttons = [
@@ -33,7 +32,7 @@ export function Header () {
     return (
         <div className="flex flex-col font-[Roboto] text-[#F5F5F5]">
             <div className="flex flex-col gap-2 py-2 md:px-10">
-                <div className="flex justify-between text-[#828282] text-[14px]">
+                <div className="flex justify-between text-[#828282] text-sm">
                     <div className="flex gap-2 items-center">
                         <TiLocationArrowOutline className="h-3 w-2.75" />
                         <p>Москва</p>
@@ -41,14 +40,14 @@ export function Header () {
                     <p>+7 (495) 120-35-20</p>
                 </div>
                 <div className="flex justify-between">
-                    <div className="flex gap-9">
+                    <div className="flex gap-6">
                         <Image className="select-none"
                         src='/logohpc.svg'
                         alt='!'
                         width={122}
                         height={16}
                         />
-                        <div className="text-[14px] gap-6 hidden lg:flex">
+                        <div className="text-sm gap-6 hidden lg:flex">
                             {buttons.map((btn) => {
                                 const activeid = btn.label === active
                                 return (
@@ -72,7 +71,7 @@ export function Header () {
                 width={18}
                 height={20}
                 />
-                <div className="text-[14px] flex overflow-x-auto font-medium text-[#9C9C9C] ">
+                <div className="text-sm flex overflow-x-auto font-medium text-[#9C9C9C] ">
                     {nav.map((nav) => (
                         <div className='flex items-center hover:text-[#C0FF01] transition-all duration-200 ease-in-out' key={nav.label}>
                             <SlArrowRight className="mx-4"/>

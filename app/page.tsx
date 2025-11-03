@@ -46,7 +46,7 @@ export default function Home () {
           </div>
           <div className="flex justify-center w-full mt-2 mb-12">
             <button className="flex text-center bg-[#B91C1C] py-2.5 px-5 rounded-[50px] max-w-[320px] w-full justify-center gap-2 cursor-pointer active:bg-[#661111] transition-all duration-200 ease-in-out">
-              <p className="text-[14px] font-medium select-none">Вызов принят</p>
+              <p className="text-sm font-medium select-none">Вызов принят</p>
               <Image className="select-none"
               src='/secondlogowhite.svg'
               alt='!'
